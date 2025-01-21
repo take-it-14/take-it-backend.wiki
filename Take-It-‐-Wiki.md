@@ -1,6 +1,6 @@
 ## 기술적 의사결정
 
-- [보상 트랜잭션 방법](https://github.com/take-it-14/take-it-backend/wiki/%EB%B3%B4%EC%83%81-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%B0%A9%EB%B2%95)
+- [보상 트랜잭션 방법](https://github.com/take-it-14/take-it-backend/wiki/%5B%F0%9F%93%96%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%5D-%EB%B3%B4%EC%83%81-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%B0%A9%EB%B2%95)
 - [재고 관리 동시성 해결 방법](https://github.com/take-it-14/take-it-backend/wiki/%EC%9E%AC%EA%B3%A0-%EA%B4%80%EB%A6%AC-%EB%8F%99%EC%8B%9C%EC%84%B1-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95)
 - [외부용 API와 내부용(Feign) API 분리](https://github.com/take-it-14/take-it-backend/wiki/%EC%99%B8%EB%B6%80%EC%9A%A9-API%EC%99%80-%EB%82%B4%EB%B6%80%EC%9A%A9(Feign)-API-%EB%B6%84%EB%A6%AC)
 - [대기열 구현 방식 의사 결정](https://github.com/take-it-14/take-it-backend/wiki/%EB%8C%80%EA%B8%B0%EC%97%B4-%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
