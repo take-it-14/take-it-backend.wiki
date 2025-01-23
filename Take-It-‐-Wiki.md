@@ -10,3 +10,4 @@
 - [멀티 모듈 build 관련 문제](https://github.com/take-it-14/take-it-backend/wiki/%5B%F0%9F%91%8C%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88-build-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)
 - [PostgreSQL Reserved Connections 이슈](https://github.com/take-it-14/take-it-backend/wiki/%5B%F0%9F%91%8C%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-PostgreSQL-Reserved-Connections-%EC%9D%B4%EC%8A%88)
 - [Interceptor 순환 의존성 문제](https://github.com/take-it-14/take-it-backend/wiki/%5B%F0%9F%91%8C%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Interceptor-%EC%88%9C%ED%99%98-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%AC%B8%EC%A0%9C)
+- [상품 조회 API 최적화](https://github.com/take-it-14/take-it-backend/wiki/%5B%F0%9F%91%8C%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C-API-%EC%B5%9C%EC%A0%81%ED%99%94)
